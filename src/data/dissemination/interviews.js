@@ -119,4 +119,28 @@ export const INTERVIEWS = [
     mediaUrl: 'https://youtu.be/A2oH4KUQdDc',
     tags: ['soil geography', 'Mediterranean', 'Slovenia'],
   },
+  {
+    slug: 'students-medsoils-challenge-adiyaman',
+    title: 'Students on the MEDSOILS Challenge master’s programme',
+    type: 'video',
+    interviewee: {
+      name: 'MEDSOILS Challenge students',
+      role: 'Master’s programme students',
+      institution: 'Stavroula Zacharoudi, Ieva Erdberga and Tim Gregorčič',
+    },
+    date: '2026-12-03',
+    duration: 130,
+    language: 'en',
+    cover: {
+      alt: 'Ieva Erdberga, a MEDSOILS Challenge student, sitting on a sofa in front of a bamboo screen during the interviews in Adıyaman',
+      color: '#6c6b5f',
+    },
+    summary: 'Three MEDSOILS Challenge students, from Greece, Latvia and Slovenia, talk about what makes the master’s programme special, the pressures on Mediterranean soils and why soil matters to everyone. Recorded during the project trip to Adıyaman.',
+    description: [
+      'Stavroula Zacharoudi is a forester and environmental scientist from Greece who is completing a PhD in forest ecophysiology. Ieva Erdberga comes from the Latvia University of Life Sciences and Technologies, where her work includes soil studies in agricultural fields and Scots pine stands. Tim Gregorčič is a PhD student and researcher in the Department of Geography at the University of Ljubljana’s Faculty of Arts, where he has worked on soil geography teaching and on climate change impacts on Slovenian forests. All three are students on the one-year MEDSOILS Challenge master’s programme.',
+      'In this interview, recorded during the trip to Adıyaman, they explain why the programme stands out: lectures combined with week-long field trips every two or three months, where soil properties learned in theory are studied in practice. They point to climate change, drought and erosion as the greatest pressures on Mediterranean soils, and to soil as the foundation of our lives, something that matters not only to scientists and decision-makers but to anyone. In English, with English subtitles.',
+    ],
+    mediaUrl: 'https://youtu.be/tnCyZKq6ZuY',
+    tags: ['students', 'master’s programme', 'Mediterranean'],
+  },
 ]
