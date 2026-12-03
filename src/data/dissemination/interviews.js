@@ -140,7 +140,7 @@ export const INTERVIEWS = [
       'Stavroula Zacharoudi is a forester and environmental scientist from Greece who is completing a PhD in forest ecophysiology. Ieva Erdberga comes from the Latvia University of Life Sciences and Technologies, where her work includes soil studies in agricultural fields and Scots pine stands. Tim Gregorčič is a PhD student and researcher in the Department of Geography at the University of Ljubljana’s Faculty of Arts, where he has worked on soil geography teaching and on climate change impacts on Slovenian forests. All three are students on the one-year MEDSOILS Challenge master’s programme.',
       'In this interview, recorded during the trip to Adıyaman, they explain why the programme stands out: lectures combined with week-long field trips every two or three months, where soil properties learned in theory are studied in practice. They point to climate change, drought and erosion as the greatest pressures on Mediterranean soils, and to soil as the foundation of our lives, something that matters not only to scientists and decision-makers but to anyone. In English, with English subtitles.',
     ],
-    mediaUrl: 'https://youtu.be/tnCyZKq6ZuY',
+    mediaUrl: 'https://youtu.be/-mEgGjSD__A',
     tags: ['students', 'master’s programme', 'Mediterranean'],
   },
 ]
